@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  background-color: black;
+}
+
+#three-canvas-container {
+  width: 100vw;   /* ✅ viewport width */
+  height: 100vh;  /* ✅ viewport height */
+}
